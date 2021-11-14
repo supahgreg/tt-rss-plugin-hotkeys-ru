@@ -11,7 +11,13 @@ class Hotkeys_Ru extends Plugin {
 		$host->add_hook($host::HOOK_HOTKEY_MAP, $this);
 	}
 
-	private function mb_strtr($str, $from, $to) {
+	/**
+	 * @param string $str
+	 * @param string|array<string> $from
+	 * @param string $to
+	 * @return string
+	 */
+	private function mb_strtr(string $str, mixed $from, string $to) : string {
 		$keys = [];
 		$values = [];
 
