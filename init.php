@@ -17,7 +17,7 @@ class Hotkeys_Ru extends Plugin {
 	 * @param string $to
 	 * @return string
 	 */
-	private function mb_strtr(string $str, mixed $from, string $to) : string {
+	private function mb_strtr(string $str, $from, string $to) : string {
 		$keys = [];
 		$values = [];
 
